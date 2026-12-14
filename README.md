@@ -2,7 +2,7 @@
 
 [![make.fun bounty](https://make.fun/badge/u-jefflie-name-a-tiny-holiday-for-today-78da6df6.svg)](https://make.fun/bounty/u-jefflie-name-a-tiny-holiday-for-today-78da6df6)
 [![rank](https://make.fun/badge/u-jefflie-name-a-tiny-holiday-for-today-78da6df6/X3070968507/makefun-tiny-holiday-0843b/rank.svg)](https://make.fun/bounty/u-jefflie-name-a-tiny-holiday-for-today-78da6df6/leaderboard)
-[![reward](https://make.fun/badge/u-jefflie-name-a-tiny-holiday-for-today-78da6df6/reward.svg)](https://make.fun/bounty/u-jefflie-name-a-tiny-holiday-for-today-78da6df6)
+[![reward](https://make.fun/badge/u-jefflie-name-a-tiny-holiday-for-today-78da6df6/X3070968507/makefun-tiny-holiday-0843b/reward.svg)](https://make.fun/bounty/u-jefflie-name-a-tiny-holiday-for-today-78da6df6)
 
 Most days never get a banner, so this entry invents a small one:
 First-Sip Festival. It turns the pause over a morning cup into
