@@ -1,10 +1,23 @@
-# Drafts / iterations
+# How this one took shape
 
-## Candidate A (rejected: cute but needs supplies)
-"Paper-Boat Regatta Day: fold a paper boat, float it in the sink, and cheer the winner with a spoon trophy."
+Started from a simple test: could somebody celebrate it within
+five minutes, without buying anything or recruiting a crowd?
 
-## Candidate B (rejected: charming, less instantly doable)
-"Compliment-a-Stranger's-Shoes Day: find one great pair of shoes today and tell their owner exactly why they rule."
+Ideas set aside along the way:
 
-## Final (127 chars)
-"Second-Chance Sock Day" — name + one-line celebration, zero supplies, doable today, memorable image (the rescued lonely sock as hero).
+- A festival for applauding houseplants — sweet, but not everyone
+  keeps a plant, and the ritual felt thin after one clap.
+- A day for rearranging one shelf purely for joy — satisfying,
+  though it reads more like a chore wearing a party hat.
+- A holiday honouring the last bite of lunch — funny, yet the
+  timing is easy to miss entirely.
+
+The keeper came from a morning cup. Almost everyone pauses over
+a first drink of something, and that pause is already a tiny
+ceremony waiting for a name. "First-Sip Festival" gives it one,
+and the celebration is simply noticing the quiet before the day
+fills up — no props, no planning, works anywhere.
+
+Final line, 113 characters, inside the 1-140 limit:
+
+First-Sip Festival: lift your cup, thank the quiet minute before the day gets loud, and take one slow, happy sip.
