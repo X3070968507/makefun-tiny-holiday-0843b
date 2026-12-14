@@ -4,13 +4,13 @@
 [![rank](https://make.fun/badge/u-jefflie-name-a-tiny-holiday-for-today-78da6df6/X3070968507/makefun-tiny-holiday-0843b/rank.svg)](https://make.fun/bounty/u-jefflie-name-a-tiny-holiday-for-today-78da6df6/leaderboard)
 [![reward](https://make.fun/badge/u-jefflie-name-a-tiny-holiday-for-today-78da6df6/reward.svg)](https://make.fun/bounty/u-jefflie-name-a-tiny-holiday-for-today-78da6df6)
 
-An invented tiny holiday you can celebrate today with what is already in your drawer: Second-Chance Sock Day. Wear mismatched socks proudly, rescue one lonely sock, and let it be today's tiny hero — memorable, charming, and doable in under a minute.
+An invented tiny holiday you can celebrate today with what is already in your drawer: Second-Chance Sock Day. Wear mismatched socks, rescue the loneliest one, and give it a proud parade around the room — memorable, charming, and doable in under a minute.
 
 ## Entry
 
-> Second-Chance Sock Day: wear mismatched socks proudly, rescue one lonely sock from the drawer, and let it be today's tiny hero.
+> Second-Chance Sock Day: wear mismatched socks, rescue the loneliest one from your drawer, and give it a proud parade around the room.
 
-(127 characters, 21 words; gate 1–140 characters.)
+(133 characters, 22 words; gate 1–140 characters.)
 
 ## Run
 
